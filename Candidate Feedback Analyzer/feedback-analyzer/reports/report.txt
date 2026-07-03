@@ -1,0 +1,17 @@
+=== Candidate Feedback Report ===
+Generated On: 2026-07-02 13:22:19.809243
+
+--- Detailed Results ---
+John: Positive -> good performance and excellent communication
+Sara: Negative -> poor coding skills and weak logic
+Mike: Neutral -> average but improving slowly
+Anna: Positive -> excellent teamwork and good attitude
+Tom: Negative -> bad performance and poor understanding
+INVALID ENTRY: InvalidLineWithoutComma
+Alex: Positive -> good good good excellent excellent
+
+--- Summary ---
+Positive: 3
+Negative: 2
+Neutral: 1
+Invalid: 1
